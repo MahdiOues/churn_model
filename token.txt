@@ -1,0 +1,2 @@
+GITHUB_TOKEN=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
+DOCKERHUB_TOKEN=dckr_pat_Sek2ukTPIjgFGOz7nQBDswsGMwY
